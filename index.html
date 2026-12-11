@@ -7,7 +7,7 @@ button{font:inherit;padding:9px 18px;margin-top:10px;background:#1f4e79;color:#f
 <form id="f"><input type="password" id="pw" autocomplete="off" autofocus aria-label="Password"><button id="go">Open the model</button></form><p id="msg"></p>
 <small>In development - information only. Check against the original drawings, specification and site conditions before use; not for construction or setting out. No warranty is given and no liability accepted. (c) Buckler Surveys &amp; Engineering.</small></main>
 <script>
-const K={"s": "c8RlbYeYDt9XO8Y5nDY+Fw==", "i": "OrQkHdsEVdTGWpcn", "n": 600000};const b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));const msg=t=>{document.getElementById("msg").textContent=t};
+const K={"s": "R/zSVXrFzTYH8lfmZb1qFA==", "i": "6Jnlb4O7God0lBIZ", "n": 600000};const b=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));const msg=t=>{document.getElementById("msg").textContent=t};
 document.getElementById("f").onsubmit=async e=>{e.preventDefault();const go=document.getElementById("go");go.disabled=true;
  try{if(!window.crypto||!crypto.subtle){msg("This browser cannot unlock the page. Open the web link (https) in a current browser.");go.disabled=false;return}
   msg("Fetching the model (about 14 MB)...");const r=await fetch("model.bin",{cache:"no-store"});if(!r.ok)throw new Error("fetch");const data=await r.arrayBuffer();
