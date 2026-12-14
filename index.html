@@ -4,7 +4,7 @@
 h1{font-size:19px;margin:0 0 4px}p{margin:8px 0}input{font:inherit;padding:9px;width:100%;box-sizing:border-box;border:1px solid #9aa1a8;border-radius:4px}
 button{font:inherit;padding:9px 18px;margin-top:10px;background:#1f4e79;color:#fff;border:0;border-radius:4px}#msg{color:#b00020;min-height:1.4em}small{color:#5a6470;display:block;margin-top:16px;font-size:11.5px}</style></head>
 <body><main><h1>Fairbanks Studios, Elstree - site model</h1><p>Buckler Surveys &amp; Engineering. This model is shared by invitation. Enter the password you were given.</p>
-<form id="f"><input type="password" id="pw" autocomplete="off" autofocus aria-label="Password"><label style="display:block;margin-top:8px;font-size:13px"><input type="checkbox" id="sh" style="width:auto;margin-right:6px">Show the password</label><button id="go">Open the model</button></form><p id="msg"></p>
+<form id="f"><input type="password" id="pw" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" autofocus aria-label="Password"><label style="display:block;margin-top:8px;font-size:13px"><input type="checkbox" id="sh" style="width:auto;margin-right:6px">Show the password</label><button id="go">Open the model</button></form><p id="msg"></p>
 <small>In development - information only. Check against the original drawings, specification and site conditions before use; not for construction or setting out. No warranty is given and no liability accepted. (c) Buckler Surveys &amp; Engineering.</small></main>
 <script>
 const N=600000;document.getElementById("sh").onchange=e=>{document.getElementById("pw").type=e.target.checked?"text":"password"};const msg=t=>{document.getElementById("msg").textContent=t};
